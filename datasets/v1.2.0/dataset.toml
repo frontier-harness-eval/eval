@@ -1,0 +1,88 @@
+[dataset]
+name = "frontier-harness-eval/frontier-harness-eval"
+version = "v1.2.0"
+description = "FrontierHarness Eval v1.2.0 includes 20 long-horizon tasks, 10 from Terminal-Bench 4.1.1 (Harbor revision 6) and 10 from Terminal-Bench-Science 0.1.0 (Harbor revision 10)."
+keywords = [ "agent-evaluation", "harness-comparison",]
+[[dataset.authors]]
+name = "FrontierHarness"
+
+
+[[tasks]]
+name = "terminal-bench/takens-embedding-lean"
+digest = "sha256:e5c338cf7f6330f7b7fdf052042763b0aad4b830163a95d062a5fa03541c4f3d"
+
+[[tasks]]
+name = "terminal-bench/batched-eval-parity"
+digest = "sha256:75aa17c7ae108855cf6fc86387a5e1c05ce2fd32625af39535b6390e258b12fe"
+
+[[tasks]]
+name = "terminal-bench/data-anonymization"
+digest = "sha256:4f73e8a9125909be284c14c0b50a3f23a6f3dfa0685623af04715a6670b24072"
+
+[[tasks]]
+name = "terminal-bench/ontology-kg-querying"
+digest = "sha256:8e1da61bec7c4a35dce988fa59b300ce79699e8ffb602265cf06d7ec42a60988"
+
+[[tasks]]
+name = "terminal-bench/coq-block-bound"
+digest = "sha256:d191cc72b8c8fb9dfc833061ecd158b13833dbc435b3507177d2cea2678d7cfd"
+
+[[tasks]]
+name = "terminal-bench/rs-archive-clone"
+digest = "sha256:3ce4ecae3481bd5177dc33eeb057fe1486ac4050016fe0ce765cde3f0d2138bf"
+
+[[tasks]]
+name = "terminal-bench/telecom-entity-resolution"
+digest = "sha256:fd037ff5d13efd33dceb4f23f621122ff1f1b0dda8fe9d75dfe5e3164a9e7e20"
+
+[[tasks]]
+name = "terminal-bench/distributed-dedup"
+digest = "sha256:3e0bac6d5050ca614eb365244ec6243cd429f13fbc214bf64d12696c68d197aa"
+
+[[tasks]]
+name = "terminal-bench/ks-solver-cpp"
+digest = "sha256:91822b59bf137ea4da2ebfd2ce08989868c468f0f90ee3d912e8b9741d7c5be6"
+
+[[tasks]]
+name = "terminal-bench/retro-console-soc"
+digest = "sha256:79361cf9b5f7af1966a1707a21e5b4528c6f638ababe8710e7b99cb7766e3046"
+
+[[tasks]]
+name = "terminal-bench-science/onsager-ising-lean"
+digest = "sha256:a72b7713688b757f6bea6e47448d894f6ddc1491aa5c8ed7a904fef9b6e46882"
+
+[[tasks]]
+name = "terminal-bench-science/inverse-waveguide-shape"
+digest = "sha256:2e798c88bc50bce23fead7e9ea6550a384a3735e0af2fe7674e704df449c8260"
+
+[[tasks]]
+name = "terminal-bench-science/small-area-equivalence"
+digest = "sha256:fdbf952fcc0b32a512a59f03c347b97ef6dea6694095dc7c191c37593f5a7d9e"
+
+[[tasks]]
+name = "terminal-bench-science/finite-free-stam"
+digest = "sha256:27880ab19d400debb58ba3f2959e294450f69ad92ee69c5724b78168c18bdc2f"
+
+[[tasks]]
+name = "terminal-bench-science/gen-turan-paths"
+digest = "sha256:cf650bffd15e1ff99f69a5ba032f55451a1e4637924717f162347ae67cfd9c60"
+
+[[tasks]]
+name = "terminal-bench-science/highdim-mediation-debiasing"
+digest = "sha256:9bdbaa358a1c2e93415a66158d4e4a92eabec8f4d48d143ff95459b01afe5f87"
+
+[[tasks]]
+name = "terminal-bench-science/koopman-mfg-id"
+digest = "sha256:ba37bd6173cc7d21aff84b2124524ef2ec60cb85f5f9cef2c42e6111ad9ed18f"
+
+[[tasks]]
+name = "terminal-bench-science/navigation-sensor-calibration"
+digest = "sha256:0e559f50518c6bb5cf0a37e163dceecb61efc83fe151aada66b71554f5dfc8b0"
+
+[[tasks]]
+name = "terminal-bench-science/cmb-cross-inference"
+digest = "sha256:855f6ef3034aa3900525329516be1733e06e0363bb51796d26d326a2ce2cd4d0"
+
+[[tasks]]
+name = "terminal-bench-science/linked-cell-suppression"
+digest = "sha256:34d92f30b75011c93d55caced3a4a58c6f68a7bebdbb601b36cb6561ef4069c0"

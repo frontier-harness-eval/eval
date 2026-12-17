@@ -1,0 +1,12 @@
+{
+  "datasets": [
+    {
+      "package": "frontier-harness-eval/frontier-harness-eval",
+      "tag": "v1.2.0",
+      "digest": "sha256:4baf57c495700b3f13a0d6aba1a8712b499e0cdac04ab927805ef1b2c3d25c3b",
+      "tasks": 20,
+      "visibility": "public",
+      "url": "https://hub.harborframework.com/orgs/frontier-harness-eval/datasets/frontier-harness-eval/v1.2.0/tasks"
+    }
+  ]
+}

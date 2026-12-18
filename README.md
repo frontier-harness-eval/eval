@@ -161,7 +161,17 @@ uv run python scripts/run_baseten_eval.py
 - **Trials:** 62 tasks × 22 configurations × 4 attempts × 5 models = 27,280.
 - **Runtime:** 1–4 vCPU, 2–8 GB memory, 32 GB disk, 15-minute to 8-hour agent timeout.
 - **Scoring:** pass rate is verifier passes divided by scored attempts. Timeouts get a grade. Reward hacking is a fail.
-- **Cost:** list price × reported tokens.
+
+### Inference cost
+
+We estimate inference cost from the token counts Baseten reports for each successful request. We use the 29 October 2026 list prices for uncached input, cached input and output. Uncached input equals total input minus cached input. We exclude sandbox costs.
+
+The trial record marks the estimate as approximate in two cases.
+
+- If a request has no response or a successful response lacks usage data, we omit that request.
+- If a response lacks cache details, we price all input for that request as uncached.
+
+The leaderboard uses each trial's `cost_usd` from the [results feed](https://frontierharness.org/api/live). When provider records are incomplete, the feed can show token counts from the harness. These counts can differ from the counts used to estimate cost.
 
 ## Use the data
 
